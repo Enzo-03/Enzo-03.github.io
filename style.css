@@ -1,0 +1,31 @@
+h1, h2, h3, h4, h5, h6 {
+    color: #3c3836; /* gruvbox fg1 */
+}
+
+body {
+    margin: 40px auto;
+    max-width: 650px;
+    padding: 0 10px;
+
+    font-family: "Times New Roman", Times, serif;
+    font-size: 16px;
+    line-height: 1.1;
+
+    background-color: #f9f5d7; /* gruvbox bg0_h */
+    color:#504945; /* gruvbox fg2 */
+}
+
+/* normal link */
+a {
+    color:#076678;  /* gruvbox blue (hard) */
+}
+
+/* focus (kb) or hover (mouse) */
+a:focus,
+a:hover {
+    color:#79740e; /* gruvbox green */
+}
+
+
+    
+
