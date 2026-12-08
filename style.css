@@ -26,6 +26,18 @@ a:hover {
     color:#79740e; /* gruvbox green */
 }
 
+table {
+  table-layout: auto;
+  width: 650px;
+  margin: 10px auto;
+  border-collapse: collapse;
+  line-height: 1.5;
+}
+
+th,
+td {
+  text-align: left;
+}
 
     
 
